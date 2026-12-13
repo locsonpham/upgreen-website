@@ -46,10 +46,9 @@
     'banner.4': 'Promo banner 4',
 
     // intro
-    'intro.kicker': 'Brand name',
-    'intro.title': 'Featured collection',
-    'intro.p1': 'A short introduction to the brand and its collection. Replace this with your own story: your mission, core values and what makes your products different.',
-    'intro.p2': 'A second paragraph can describe the materials, the sustainable production process or your commitment to the community and the environment.',
+    'intro.p1': 'Bringing Green Solutions through highly functional, beautifully designed products made from recycled materials',
+    'intro.p2': 'Organizing green workshops',
+    'intro.p3': 'Supporting businesses with their CSR activities',
     'common.more': 'Learn more',
 
     // process
@@ -141,20 +140,21 @@
     'faq.answer': 'Sample answer. Replace with actual content.',
 
     // footer
-    'footer.company': 'YOUR COMPANY NAME',
-    'footer.about': 'A short description of the company and its field of business.',
+    'footer.about': 'Recycling centre · Interior design studio. Not A Choice But A Way Of Life.',
     'footer.policies': 'Policies',
     'footer.privacy': 'Privacy policy',
     'footer.returns': 'Return policy',
     'footer.shipping': 'Shipping policy',
     'footer.guide': 'Shopping guide',
     'footer.contact': 'Contact',
-    'footer.address': 'Company address',
+    'footer.address': '163/14/14 To Hien Thanh St., Ward 13, District 10, Ho Chi Minh City',
     'footer.newsletter': 'Newsletter',
     'footer.newsletterDesc': 'Get the latest product and event updates.',
     'footer.email': 'Your email',
     'footer.send': 'Send',
-    'toTop': 'Back to top'
+    'toTop': 'Back to top',
+    'chat.messenger': 'Chat on Messenger',
+    'chat.zalo': 'Chat on Zalo'
   };
 
   const STRINGS = {
