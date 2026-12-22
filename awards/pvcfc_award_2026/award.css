@@ -1,0 +1,95 @@
+/* PVCFC Award 2026 — trang câu chuyện thiết kế. Số đo theo bản thiết kế rộng 1440px. */
+.pv {
+  --pv-bg: #f9faf5;
+  --pv-ink: #0a352c;
+  --pv-text: #344c45;
+  --pv-green: #076b41;
+  --pv-green-chip: #217249;
+  --pv-chip: #e8eee2;
+  --pv-panel: #e0ebdb;
+  --pv-gold: #b39563;
+  --pv-line: #cecec6;
+  --pv-dark: #183c32;
+  --pv-bar: #bac7b3;
+  --pv-bar-gold: #f2d380;
+  background: var(--pv-bg);
+  color: var(--pv-text);
+}
+.pv-wrap { max-width: 1328px; margin: 0 auto; padding: 0 16px; }
+
+/* masthead */
+.pv-logos { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 48px 0 6px; border-bottom: 1px solid var(--pv-line); }
+.pv-logos img { height: auto; }
+.pv-logos img:first-child { width: min(624px, 62%); }
+.pv-logo-ug { flex: none; width: min(236px, 30%); }
+.pv-kicker { margin-top: 36px; font-size: 22px; font-weight: 700; color: var(--pv-green); text-transform: uppercase; letter-spacing: .3px; }
+.pv-kicker span { margin: 0 6px; }
+.pv-title { margin-top: 10px; font-size: clamp(34px, 5.3vw, 76px); font-weight: 800; line-height: 1.12; color: var(--pv-ink); text-transform: uppercase; letter-spacing: .5px; }
+.pv-quote { margin-top: 18px; font-family: "Noto Serif", Georgia, serif; font-size: clamp(22px, 2.4vw, 34px); color: #24403a; }
+
+/* shared type */
+.pv-h2 { font-size: clamp(22px, 2.1vw, 30px); font-weight: 700; line-height: 1.4; color: var(--pv-ink); text-transform: uppercase; letter-spacing: .5px; }
+.pv-text { margin-top: 18px; font-size: clamp(17px, 1.55vw, 22px); line-height: 1.65; }
+.pv-text-sm { font-size: clamp(16px, 1.45vw, 20px); line-height: 1.55; }
+.pv-strong { font-size: clamp(17px, 1.55vw, 22px); font-weight: 700; color: var(--pv-ink); }
+
+/* inspiration + trophy */
+.pv-row-story { display: grid; grid-template-columns: 494fr 758fr; gap: 44px; margin-top: 36px; padding-bottom: 40px; border-bottom: 1px solid var(--pv-line); }
+.pv-story { border-top: 2px solid var(--pv-gold); padding-top: 30px; }
+.pv-photo { margin-top: 36px; }
+.pv-photo img { width: 100%; height: auto; }
+.pv-photo figcaption { margin-top: 14px; font-size: 18px; color: var(--pv-text); }
+.pv-trophy { background: var(--pv-panel); border-radius: 22px; padding: 36px 22px 24px; display: grid; grid-template-columns: 55% 45%; align-items: end; }
+.pv-trophy figure { display: flex; flex-direction: column; align-items: center; }
+.pv-trophy img { height: auto; }
+.pv-trophy figure:first-child img { width: min(340px, 82%); }
+.pv-trophy figure:last-child img { width: min(226px, 72%); }
+.pv-trophy figcaption { align-self: stretch; text-align: center; margin-top: 8px; padding-top: 12px; border-top: 2px solid #c6d1c0; font-size: 18px; font-weight: 700; color: var(--pv-ink); text-transform: uppercase; }
+
+/* material + values */
+.pv-row-split { display: grid; grid-template-columns: 1fr 1fr; gap: 66px; padding: 34px 0 56px; }
+.pv-big { margin-top: 8px; font-size: clamp(44px, 4.3vw, 62px); font-weight: 800; line-height: 1.1; color: var(--pv-green); }
+.pv-row-split .pv-strong { margin-top: 10px; }
+.pv-row-split .pv-text { margin-top: 14px; }
+.pv-swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 70px; max-width: 612px; }
+.pv-swatches img { width: 100%; height: 62px; object-fit: cover; }
+.pv-steps { margin-top: 14px; font-size: 18px; font-weight: 700; color: var(--pv-green); }
+.pv-values { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; margin: 44px 0 40px; }
+.pv-values li { display: flex; align-items: center; min-height: 56px; padding: 0 24px; border-radius: 8px; background: var(--pv-chip); font-size: clamp(17px, 1.55vw, 22px); font-weight: 600; color: #0e3027; }
+.pv-values li.on { background: var(--pv-green-chip); color: #fff; }
+
+/* impact */
+.pv-impact { background: var(--pv-dark); color: #fff; padding: 46px 0 56px; }
+.pv-impact-row { display: grid; grid-template-columns: 1fr 1fr; gap: 66px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,.22); }
+.pv-impact-h { font-size: clamp(17px, 1.55vw, 22px); font-weight: 700; text-transform: uppercase; letter-spacing: .4px; color: #dce7e0; }
+.pv-impact-h-sm { font-size: clamp(16px, 1.35vw, 19px); }
+.pv-impact-h .unit { text-transform: none; }
+.pv-co2 { margin-top: 10px; font-size: clamp(48px, 4.8vw, 68px); font-weight: 800; line-height: 1.2; }
+.pv-co2 sub { font-size: .55em; vertical-align: -.12em; }
+.pv-impact .pv-strong { margin-top: 12px; color: #fff; }
+.pv-range { margin-top: 10px; font-size: clamp(16px, 1.4vw, 20px); color: #c4d2ca; }
+.pv-bar { margin-top: 24px; }
+.pv-bar p { font-size: clamp(16px, 1.45vw, 21px); color: #e4ece7; }
+.pv-bar-line { display: flex; align-items: center; gap: 28px; margin-top: 10px; }
+.pv-bar-fill { flex: none; height: 22px; border-radius: 5px; background: var(--pv-bar); width: calc((100% - 90px) * var(--v) / 60); }
+.pv-bar-gold .pv-bar-fill { background: var(--pv-bar-gold); }
+.pv-bar-line b { font-size: clamp(22px, 2vw, 28px); font-weight: 700; }
+.pv-note { margin-top: 24px; font-size: clamp(14px, 1.25vw, 18px); line-height: 1.6; color: #c9d6cf; }
+
+.pv-band { background: var(--pv-panel); padding: 34px 16px 40px; text-align: center; }
+.pv-band p { font-family: "Noto Serif", Georgia, serif; font-size: clamp(24px, 2.9vw, 42px); color: #113427; }
+
+@media (max-width: 900px) {
+  .pv-row-story, .pv-row-split, .pv-impact-row { grid-template-columns: 1fr; gap: 36px; }
+  .pv-swatches { margin-top: 28px; }
+  .pv-values { margin: 24px 0; }
+}
+@media (max-width: 560px) {
+  .pv-logos { padding-top: 28px; }
+  .pv-trophy { padding: 24px 12px 18px; }
+  .pv-trophy figcaption { font-size: 15px; }
+  .pv-values { gap: 10px; }
+  .pv-values li { min-height: 48px; padding: 0 14px; font-size: 15px; }
+  .pv-swatches { gap: 10px; }
+  .pv-swatches img { height: 44px; }
+}

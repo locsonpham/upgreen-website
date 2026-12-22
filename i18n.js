@@ -5,11 +5,13 @@
 // - STRINGS chứa chuỗi do JS sinh ra (Green Passport, thông báo…), cần đủ cả vi và en.
 // - Ngôn ngữ chọn theo ?lang=en, sau đó tới lựa chọn đã lưu, mặc định là vi.
 //   Khi đổi ngôn ngữ sẽ phát sự kiện "langchange" trên document.
+// - Trang con có thể thêm bản dịch riêng bằng window.I18N_EN = { key: '...' } khai báo trước khi nạp file này.
 (() => {
   const EN = {
     // header
     'nav.home': 'Home',
     'nav.intro': 'About',
+    'nav.awards': 'Awards',
     'nav.products': 'Products',
     'nav.cat1': 'Category 1',
     'nav.cat2': 'Category 2',
@@ -111,6 +113,15 @@
     'stats.2': 'Partner businesses',
     'stats.3': 'Tons of plastic recycled',
     'stats.4': 'Events organized',
+    'awards.title': 'Awards &amp; Recognition',
+    'awards.intro': 'Awards and recognition for UPGREEN’s journey of spreading a green lifestyle.',
+    'awards.pvcfc.org': 'Trophy design &amp; production for PVCFC',
+    'awards.pvcfc.desc': 'A trophy crafted from 10 kg of RePlastic™ recycled plastic, avoiding an estimated 41 kg CO₂e compared with virgin plastic.',
+    'awards.more': 'Read the design story',
+    'awards.2.name': 'Award name 2',
+    'awards.3.name': 'Award name 3',
+    'awards.org': 'Awarding organization',
+    'awards.desc': 'A short description of the award and the category won.',
     'team.title': 'Our team',
     'team.name': 'Full name',
     'team.role': 'Position',
@@ -156,6 +167,7 @@
     'chat.messenger': 'Chat on Messenger',
     'chat.zalo': 'Chat on Zalo'
   };
+  Object.assign(EN, window.I18N_EN || {});
 
   const STRINGS = {
     vi: {
